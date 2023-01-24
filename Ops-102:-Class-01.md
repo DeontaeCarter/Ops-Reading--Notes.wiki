@@ -12,7 +12,9 @@ How were investigators able to trace the chips back to the source?
 * Multiple people familiar with the matter say investigators found that the chips had been inserted at factories run by manufacturing subcontractors in China. The microchips were manufactured in China, meaning that seeding changes happened at the creation of the hardware.   
 
 
-
+## Things I want to know more about
+* I want to know more about the countermeasures, if any, were done. 
+* Did anything major happen that resulted in the discovery of the microchips?
 
 
 
