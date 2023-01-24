@@ -1,3 +1,5 @@
+Learning about BIOS is crucial to this topic because understanding the booting process, can help with troubleshooting and further expand yout knowledge base of computing procedures. 
+
 What is the BIOS?
 * Basic input and Output System: Works hand and hand with the CMOS to load the OS and other essential data. 
 
