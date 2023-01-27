@@ -4,3 +4,5 @@
 * https://ubuntu.com/tutorials/command-line-for-beginners#1-overview
 * https://apps.ankiweb.net/
 * https://www.amazon.com/CompTIA-Fundamentals-ITF-Study-Guide/dp/111951312X
+* https://docs.google.com/presentation/d/1QHDvGUTWYyxGt_x49SEiw5Z9vzsu5fCHgDeZgRWXKMs/edit#slide=id.ge1be392f3b_2_216
+* 
