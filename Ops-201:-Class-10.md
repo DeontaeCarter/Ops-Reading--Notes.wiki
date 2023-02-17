@@ -10,6 +10,10 @@
 # Recovery
 * Recovery is the act of restoring data. As mentioned before, backing up data is essential. If driver failure happens then that's when data backup comes into play. There are 4 methods of data recovery: Logical, Physical, Instant, and continuous backups. Each recovery is different but with the same outcome. There are also installed methods of recovery, like windows recovery option. If a PC becomes corrupted, then there is a recovery option from the boot menu and that be used to recovery data and repair broken drivers and hardware. 
 
+# Veeam Backup
+
+With that all explained, Veeam is a Virtual machine backup software. VeeamZIP delivers technology that lets you create backups of running VMs. With VeeamZIP, you have to specify only two things – the VM you want to backup and where your resulting backup file will go. It’s that easy! The backup will be deduplicated (within the single VM being backed up) and compressed, resulting in significantly lower backup storage requirements. Many people ask what benefit this will provide in terms of disk space when only a single VM is involved, when I use VeeamZIP on a single VM; the disk savings are usually about half that of the VM’s actual usage on disk. [Veeam.com](https://www.veeam.com/blog/how-to-get-started-with-veeam-backup-free-edition.html)
+
 
 ## Things I want to know more about
 * 3-2-1 rules are mainly used for business, but is there a similar method for users who don't work with as much data as business?
